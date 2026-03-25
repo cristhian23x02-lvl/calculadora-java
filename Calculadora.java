@@ -1,0 +1,1 @@
+public class Calculadora { public static void main(String[] args) { System.out.println("Suma: " + (5 + 3)); System.out.println("Resta: " + (5 - 3)); System.out.println("Multiplicacion: " + (5 * 3)); System.out.println("Division: " + (5 / 3)); } } 
